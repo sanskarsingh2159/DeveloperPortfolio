@@ -1,0 +1,56 @@
+total 96
+drwxr-x--- 11 sanskarsingh2008 sanskarsingh2008  4096 Nov 28 16:22 .
+drwxr-xr-x  3 root             root              4096 Oct 13 15:57 ..
+-rw-------  1 sanskarsingh2008 sanskarsingh2008 14579 Nov 25 21:19 .bash_history
+-rw-r--r--  1 sanskarsingh2008 sanskarsingh2008   220 Oct 13 15:57 .bash_logout
+-rw-r--r--  1 sanskarsingh2008 sanskarsingh2008  3771 Oct 13 15:57 .bashrc
+drwxr-x---  4 sanskarsingh2008 sanskarsingh2008  4096 Oct 13 16:00 .cache
+drwxr-x---  5 sanskarsingh2008 sanskarsingh2008  4096 Oct 30 17:16 .config
+-rw-r--r--  1 sanskarsingh2008 sanskarsingh2008    94 Nov  3 04:24 .gitconfig
+drwxr-xr-x  2 sanskarsingh2008 sanskarsingh2008  4096 Oct 13 16:00 .landscape
+-rw-------  1 sanskarsingh2008 sanskarsingh2008    20 Nov 11 16:54 .lesshst
+drwx------  3 sanskarsingh2008 sanskarsingh2008  4096 Oct 24 04:19 .local
+-rw-r--r--  1 sanskarsingh2008 sanskarsingh2008     0 Nov 28 16:09 .motd_shown
+-rw-r--r--  1 sanskarsingh2008 sanskarsingh2008   807 Oct 13 15:57 .profile
+drwxr-xr-x  8 sanskarsingh2008 sanskarsingh2008  4096 Nov 28 16:42 DeveloperPortfolio
+-rw-r--r--  1 sanskarsingh2008 sanskarsingh2008   542 Oct 24 05:03 buggy_script.sh
+drwxr-xr-x  2 sanskarsingh2008 sanskarsingh2008  4096 Oct 24 04:45 cse103_backups
+drwxr-xr-x  4 sanskarsingh2008 sanskarsingh2008  4096 Nov  3 04:25 cse103_lab
+drwxr-xr-x  3 sanskarsingh2008 sanskarsingh2008  4096 Oct 21 18:35 cse183_Lab
+-rwxr-xr-x  1 sanskarsingh2008 sanskarsingh2008   410 Oct 24 05:04 defensive_script.sh
+drwxr-xr-x  3 sanskarsingh2008 sanskarsingh2008  4096 Nov 25 18:40 developer-portfolio
+-rwxr-xr-x  1 sanskarsingh2008 sanskarsingh2008   508 Oct 24 05:03 fixed_script.sh
+-rw-r--r--  1 sanskarsingh2008 sanskarsingh2008    30 Oct 24 05:04 students.txt
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24436 15428 ?        Ss   16:09   0:00 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  16:09   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   16:09   0:00 init-watcher
+root           7  0.0  0.0   3820  2296 hvc0     Sl+  16:09   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          47  0.0  0.1  50672 18716 ?        S<s  16:09   0:00 /usr/lib/systemd/systemd-journald
+systemd+      79  0.0  0.1  22432 14444 ?        Ss   16:09   0:00 /usr/lib/systemd/systemd-resolved
+root          86  0.0  0.1  34880 12080 ?        Ss   16:09   0:00 /usr/lib/systemd/systemd-udevd
+root         106  0.0  0.0   2888  2012 ?        Ss   16:09   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         107  0.0  0.0   4472  3172 ?        Ss   16:09   0:00 /usr/sbin/cron -f -P
+Filesystem      Size  Used Avail Use% Mounted on
+none            5.8G     0  5.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            5.8G  4.0K  5.8G   1% /mnt/wsl
+drivers         476G  230G  247G  49% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            5.8G   36K  5.8G   1% /mnt/wslg
+none            5.8G     0  5.8G   0% /usr/lib/wsl/lib
+rootfs          5.8G  3.4M  5.8G   1% /init
+none            5.8G  548K  5.8G   1% /run
+none            5.8G     0  5.8G   0% /run/lock
+none            5.8G     0  5.8G   0% /run/shm
+none            5.8G   80K  5.8G   1% /mnt/wslg/versions.txt
+none            5.8G   80K  5.8G   1% /mnt/wslg/doc
+C:\             476G  230G  247G  49% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           5.8G     0  5.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           1.2G   12K  1.2G   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       560Mi        10Gi       4.1Mi       202Mi        10Gi
+Swap:          3.0Gi          0B       3.0Gi
