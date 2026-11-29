@@ -1,0 +1,26 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Sanskar Singh
+Roll Number: 2601730352
+Date: 8 NOVEMBER 2026
+
+---------- CPU INFORMATION ----------
+CPU Model:
+Model name:                              Intel(R) Core(TM) 5 210H
+Number of CPU cores:
+12
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 11Gi
+Used Memory: 572Mi
+
+---------- TOP 3 PROCESSES BY CPU ----------
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24436 15428 ?        Ss   16:09   0:00 /sbin/init
+root          86  0.0  0.1  34880 12080 ?        Ss   16:09   0:00 /usr/lib/systemd/systemd-udevd
+root         128  0.0  0.2  44112 29732 ?        Ss   16:09   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+
+==========================================
+Report generated successfully.
+==========================================
