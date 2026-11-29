@@ -1,0 +1,51 @@
+SANSKAR SINGH
+Aspiring Software Developer
+
+Email: sanskarsingh2159@gmail.com
+Phone: 9759308440
+Location: Gurgaon, INDIA
+GitHub: https://github.com/sanskarsingh2159
+LinkedIn: linkedin.com/in/sanskar-singh-372147421
+PROFESSIONAL SUMMARY
+
+Motivated computer science student interested in software
+development, Linux, programming, and modern technologies.
+Eager to develop practical skills and build real-world projects.
+
+EDUCATION
+
+Institution: KR Mangalam University
+Qualification: Pursuing Btech in CSE AI ML
+Year: Currently in 1st semester / 2030 
+
+TECHNICAL SKILLS
+
+- Linux and Ubuntu
+- Git and GitHub
+- Bash scripting
+- Python 
+- HTML and CSS 
+- curl and jq
+- REST APIs
+- JSON
+
+PROJECTS
+
+1. Developer Ecosystem Portfolio
+- Created a portfolio project using Linux and Git.
+- Developed Bash scripts for system information and backups.
+- Retrieved GitHub profile data using REST APIs.
+- Processed JSON data using jq.
+
+GitHub:
+https://github.com/sanskarsingh2159/DeveloperPortfolio
+
+CERTIFICATIONS AND ACHIEVEMENTS
+
+- CS Fundamentals Capstone Project
+- Hackerrank python basic certifivate 
+
+CAREER OBJECTIVE
+
+To continue learning software development and contribute
+to meaningful technology projects.
