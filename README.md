@@ -11,7 +11,8 @@ portfolio development.
 
 Connect
 GitHub: https://github.com/sanskarsingh2159
-LinkedIn: linkedin.com/in/sanskar-singh-372147421 # DeveloperPortfolio Beginner Developer Ecosystem Portfolio
+
+LinkedIn: https://www.linkedin.com/in/sanskar-singh-372147421/
 
 Live website: https://sanskarsingh2159.github.io/DeveloperPortfolio/
 
