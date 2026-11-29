@@ -12,7 +12,7 @@
 | Storage | 512 GB |
 | Storage Type | ssd |
 | Operating System | Ubuntu 24.04 |
-| Kernel Version | 6.x.x |
+| Kernel Version | 6.18.58.1-microsoft-standard-WSL2 |
 
 ## Binary Number Representation
 
