@@ -13,13 +13,13 @@ Number of CPU cores:
 
 ---------- MEMORY INFORMATION ----------
 Total Memory: 11Gi
-Used Memory: 572Mi
+Used Memory: 592Mi
 
 ---------- TOP 3 PROCESSES BY CPU ----------
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root           1  0.0  0.1  24436 15428 ?        Ss   16:09   0:00 /sbin/init
-root          86  0.0  0.1  34880 12080 ?        Ss   16:09   0:00 /usr/lib/systemd/systemd-udevd
-root         128  0.0  0.2  44112 29732 ?        Ss   16:09   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root           1  0.0  0.1  24608 15796 ?        Ss   16:53   0:00 /sbin/init
+root          84  0.0  0.1  36620 13240 ?        Ss   16:53   0:00 /usr/lib/systemd/systemd-udevd
+message+     115  0.0  0.0  10216  6944 ?        Ss   16:53   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
 
 ==========================================
 Report generated successfully.
